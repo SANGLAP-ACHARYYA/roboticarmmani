@@ -1,6 +1,6 @@
 import time
 
-import gym
+import gymnasium as gym
 import pybullet_envs
 import numpy as np
 from td3_torch import Agent
